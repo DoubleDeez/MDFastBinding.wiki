@@ -57,3 +57,6 @@ void UWidget::SetVisibilityInternal(ESlateVisibility InVisibility)
 	}
 }
 ```
+
+Blueprint properties on Widgets can be marked `FieldNotify` as well:  
+![image](https://user-images.githubusercontent.com/1893819/192657523-7b504f15-fddb-4baf-936b-4afb5e1164e7.png)

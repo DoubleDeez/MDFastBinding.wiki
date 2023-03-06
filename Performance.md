@@ -15,5 +15,5 @@ Having any node with the `Always` update type connected in your binding graph wi
 This type isn't selectable by the user and is instead enforced by the implementation of the binding node. Currently, the only node that uses this type is the **Field Notify** node which leverages the [Field Notification System](https://github.com/DoubleDeez/MDFastBinding/wiki/Field-Notify-Properties) to only update when a property's value changes.
 
 Here's a binding from the example asset that only runs when the Visibility of the VisImage widget changes thanks to the Field Notify system:
-![image](https://user-images.githubusercontent.com/1893819/192656804-4df57b03-2994-4e8b-a527-1aaee52ed8f3.png)  
+![image](https://user-images.githubusercontent.com/1893819/222997131-27bbfaae-f149-4af7-a87d-1842fabc17b9.png)  
 And when it does run, only the **Field Notify** and **Call a Function** nodes run since the **Read a Property** node has its Update Type set to `Once`.
